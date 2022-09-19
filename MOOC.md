@@ -4,6 +4,7 @@
 * [ewant 育网开放教育平台](https://www.ewant.org/?redirect=0)
 * [MYOOPS影像課程入口網站](https://www.myoops.org/index.php)
 * [社團法人臺灣開放式課程暨教育聯盟](https://www.tocec.org.tw/web/index.jsp)
+* [终身教育平台](https://le.ouchn.cn/home#/home)
 # 综合
 * [求索之路](https://www.qiusuozhilu.com/index.html)  
 * [渐构 Modevol](https://www.modevol.com/)
