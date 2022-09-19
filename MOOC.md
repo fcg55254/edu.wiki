@@ -1,5 +1,8 @@
 # 门户
 * [国家智慧教育公共服务平台](https://www.smartedu.cn/)
+# 综合
+* [求索之路](https://www.qiusuozhilu.com/index.html)  
+* [渐构 Modevol](https://www.modevol.com/)
 # 平台
 * [国图公开课](http://open.nlc.cn/onlineedu/client/index.htm)   
 * [译学馆 - 知识无疆界](https://www.yxgapp.com/)
