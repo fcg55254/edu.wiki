@@ -2,6 +2,8 @@
 * [国家智慧教育公共服务平台](https://www.smartedu.cn/)
 * [MOOC中国 - 慕课改变你，你改变世界](https://www.cmooc.com/)
 * [ewant 育网开放教育平台](https://www.ewant.org/?redirect=0)
+* [MYOOPS影像課程入口網站](https://www.myoops.org/index.php)
+* [社團法人臺灣開放式課程暨教育聯盟](https://www.tocec.org.tw/web/index.jsp)
 # 综合
 * [求索之路](https://www.qiusuozhilu.com/index.html)  
 * [渐构 Modevol](https://www.modevol.com/)
