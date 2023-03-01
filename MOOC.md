@@ -29,3 +29,5 @@
 * [大师课](https://www.masterclass.com/)
 # 免费课程
 * [ShareCourse 學聯網](https://www.sharecourse.net/sharecourse/course/view/categorySearch/6/23?type=2&page=1)
+# 微课
+* [五分钟课程网](http://www.5minutes.com.cn/default.aspx)
