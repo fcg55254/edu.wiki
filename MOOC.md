@@ -8,6 +8,7 @@
 # 综合
 * [求索之路](https://www.qiusuozhilu.com/index.html)  
 * [渐构 Modevol](https://www.modevol.com/)
+* [大学资源网-自我提升的学习平台](https://www.dxzy163.com/)
 # 平台
 * [国图公开课](http://open.nlc.cn/onlineedu/client/index.htm)   
 * [译学馆 - 知识无疆界](https://www.yxgapp.com/)
